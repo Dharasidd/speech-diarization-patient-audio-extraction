@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Audio and private clinical files - do not upload
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.TextGrid
+*.eaf
+*.trs
+*.cha
+*.txt
+*.csv
+*.xlsx
+
+# Model/cache/output files
+outputs/
+results/
+segments/
+patient_audio/
+doctor_audio/
+*.pkl
+*.joblib
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Environments
+venv/
+.venv/
+env/
